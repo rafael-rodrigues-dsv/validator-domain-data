@@ -4,20 +4,10 @@
     <option name="autoReloadType" value="SELECTIVE" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="ab279cf1-2ebd-4df3-beb7-3d5e84c44af1" name="Changes" comment="">
-      <change afterPath="$PROJECT_DIR$/.gitignore" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/.idea/aws.xml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/.idea/encodings.xml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/.idea/misc.xml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/.idea/vcs.xml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/pom.xml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/main/java/org/com/validatordomaindata/MainApplication.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/main/java/org/com/validatordomaindata/component/validation/FieldValidatorBuilder.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/main/java/org/com/validatordomaindata/component/validation/ValidationException.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/main/java/org/com/validatordomaindata/component/validation/ValidationRule.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/main/java/org/com/validatordomaindata/component/validation/Validator.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/main/java/org/com/validatordomaindata/model/Person.java" afterDir="false" />
+    <list default="true" id="ab279cf1-2ebd-4df3-beb7-3d5e84c44af1" name="Changes" comment="Desenvolvimento da versão 1.0.0">
+      <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/org/com/validatordomaindata/MainApplication.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/org/com/validatordomaindata/MainApplication.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/org/com/validatordomaindata/component/validation/Validator.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/org/com/validatordomaindata/component/validation/Validator.java" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -86,23 +76,39 @@
       <option name="presentableId" value="Default" />
       <updated>1754132621959</updated>
     </task>
+    <task id="LOCAL-00001" summary="Desenvolvimento da versão 1.0.0">
+      <option name="closed" value="true" />
+      <created>1754135685076</created>
+      <option name="number" value="00001" />
+      <option name="presentableId" value="LOCAL-00001" />
+      <option name="project" value="LOCAL" />
+      <updated>1754135685076</updated>
+    </task>
+    <option name="localTasksCounter" value="2" />
     <servers />
   </component>
   <component name="VcsManagerConfiguration">
     <option name="ADD_EXTERNAL_FILES_SILENTLY" value="true" />
+    <MESSAGE value="Desenvolvimento da versão 1.0.0" />
+    <option name="LAST_COMMIT_MESSAGE" value="Desenvolvimento da versão 1.0.0" />
   </component>
   <component name="XDebuggerManager">
     <breakpoint-manager>
       <breakpoints>
         <line-breakpoint enabled="true" type="java-line">
           <url>file://$PROJECT_DIR$/src/main/java/org/com/validatordomaindata/MainApplication.java</url>
-          <line>12</line>
+          <line>14</line>
           <option name="timeStamp" value="7" />
         </line-breakpoint>
         <line-breakpoint enabled="true" type="java-line">
           <url>file://$PROJECT_DIR$/src/main/java/org/com/validatordomaindata/MainApplication.java</url>
-          <line>32</line>
+          <line>34</line>
           <option name="timeStamp" value="9" />
+        </line-breakpoint>
+        <line-breakpoint enabled="true" type="java-line">
+          <url>file://$PROJECT_DIR$/src/main/java/org/com/validatordomaindata/MainApplication.java</url>
+          <line>58</line>
+          <option name="timeStamp" value="10" />
         </line-breakpoint>
       </breakpoints>
     </breakpoint-manager>

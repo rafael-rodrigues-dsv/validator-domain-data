@@ -52,6 +52,11 @@ public class FieldValidatorBuilder<T, R> {
         return this;
     }
 
+    public FieldValidatorBuilder<T, R> withCustom(Predicate<R> predicate) {
+        this.currentPredicate = predicate;
+        return this;
+    }
+
     public FieldValidatorBuilder<T, R> withMessage(String message) {
         this.currentMessage = message;
         return this;

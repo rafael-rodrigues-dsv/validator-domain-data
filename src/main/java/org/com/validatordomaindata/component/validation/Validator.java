@@ -47,11 +47,4 @@ public class Validator<T> {
         }
         return errors;
     }
-
-    public void validateAndThrow(T object) {
-        List<String> errors = validate(object);
-        if (!errors.isEmpty()) {
-            throw new ValidationException(errors);
-        }
-    }
 }
