@@ -12,10 +12,12 @@ public class FieldValidatorBuilder<T, R> {
 
     private Predicate<R> currentPredicate;
     private String currentMessage;
+    private String fieldName;
 
     public FieldValidatorBuilder(Validator<T> parentValidator, Function<T, R> getter) {
         this.parentValidator = parentValidator;
         this.getter = getter;
+        this.fieldName = getter.toString();
     }
 
     public FieldValidatorBuilder<T, R> notEmpty() {
@@ -62,11 +64,16 @@ public class FieldValidatorBuilder<T, R> {
         return this;
     }
 
+    public FieldValidatorBuilder<T, R> withFieldName(String fieldName) {
+        this.fieldName = fieldName;
+        return this;
+    }
+
     public Validator<T> done() {
         if (currentPredicate != null && currentMessage != null) {
             ValidationRule<T> rule = obj -> {
                 R value = getter.apply(obj);
-                return currentPredicate.test(value) ? null : currentMessage;
+                return currentPredicate.test(value) ? null : new ValidationError(fieldName, currentMessage);
             };
             rules.add(rule);
         }

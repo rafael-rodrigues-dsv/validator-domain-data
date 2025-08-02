@@ -8,7 +8,7 @@ public class PersonValidator implements ValidatorProvider<Person> {
     @Override
     public Validator<Person> getValidator() {
         return Validator.forClass(Person.class)
-                    .field(Person::getName)
+                .field(Person::getName)
                     .withCustom(name -> name != null && name.length() >= 3)
                     .withMessage("Name must be at least 3 characters")
                     .done()
@@ -20,11 +20,9 @@ public class PersonValidator implements ValidatorProvider<Person> {
                     .isTrue()
                     .withMessage("Terms must be accepted")
                     .done()
-                .field(Person::getAddresses)
-                    .notNullOrEmptyList()
-                    .withMessage("At least one address is required")
-                    .done()
-                .failFast(true)
+                    .nestedList(Person::getAddresses, new AddressValidator())
+                    .nested(Person::getIdentification, new IdentificationValidator())
+                .failFast(false)
                 .build();
     }
 }

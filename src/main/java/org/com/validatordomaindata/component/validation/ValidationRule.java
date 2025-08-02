@@ -7,5 +7,5 @@ public interface ValidationRule<T> {
      * @param object the object to validate
      * @return an error message if invalid, or null if valid
      */
-    String validate(T object);
+    ValidationError validate(T object);
 }
